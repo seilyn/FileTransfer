@@ -1,0 +1,293 @@
+﻿<UserControl x:Class="OutboundFileTransferTool.Views.ServerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:components="clr-namespace:OutboundFileTransferTool.Components">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="20"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Left Panel -->
+        <Border Grid.Column="0" Style="{StaticResource CardBorder}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- 상태 -->
+                <StackPanel Grid.Row="0">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <components:ModernTextBlock Text="서버 상태"
+                                                   Variant="SubHeader"
+                                                   VerticalAlignment="Center"/>
+
+                        <components:ModernTextBlock Grid.Column="1"
+                                                   Text="{Binding LocalIP, StringFormat=현재 IP: {0}}"
+                                                   Variant="Caption"
+                                                   IsSecondary="True"
+                                                   VerticalAlignment="Center"/>
+                    </Grid>
+
+                    <Border Margin="0,8,0,0">
+                        <Border.Style>
+                            <Style TargetType="Border" BasedOn="{StaticResource StatusBadge}">
+                                <Setter Property="Background" Value="#FEF3C7"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsRunning}" Value="True">
+                                        <Setter Property="Background" Value="#D1FAE5"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Border.Style>
+
+                        <TextBlock Text="{Binding StatusMessage}" FontSize="14" FontWeight="Medium">
+                            <TextBlock.Style>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="Foreground" Value="#92400E"/>
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding IsRunning}" Value="True">
+                                            <Setter Property="Foreground" Value="#065F46"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </TextBlock.Style>
+                        </TextBlock>
+                    </Border>
+                </StackPanel>
+
+                <!-- 서버 설정 -->
+                <StackPanel Grid.Row="1" Margin="0,16,0,0">
+                    <components:ModernTextBlock Text="서버 설정" Variant="SubHeader"/>
+
+                    <components:ModernCheckBox Content="연결 끊김 시 서버 자동 재시작"
+                                              IsChecked="{Binding AutoRestartOnDisconnect}"
+                                              Margin="0,8,0,0"/>
+
+                    <Grid Margin="0,12,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <components:ModernTextBlock Text="포트:" 
+                                                   Variant="Label"
+                                                   IsSecondary="True"
+                                                   VerticalAlignment="Center" 
+                                                   Margin="0,0,8,0"/>
+
+                        <components:ModernTextBox Grid.Column="1" 
+                                                  Text="{Binding Port, UpdateSourceTrigger=PropertyChanged}"
+                                                  IsEnabled="{Binding IsRunning, Converter={StaticResource InverseBoolConverter}}"
+                                                  ValidationType="Port"/>
+
+                        <StackPanel Grid.Column="2" Orientation="Horizontal" Margin="12,0,0,0">
+                            <components:ModernButton Content="시작"
+                                                    Command="{Binding StartServerCommand}"
+                                                    Variant="Primary"
+                                                    Width="100"
+                                                    Margin="0,0,8,0"/>
+
+                            <components:ModernButton Content="중지"
+                                                    Command="{Binding StopServerCommand}"
+                                                    Variant="Secondary"
+                                                    Width="100"/>
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+
+                <!-- 폴더 모니터링 -->
+                <StackPanel Grid.Row="2" Margin="0,16,0,0">
+                    <components:ModernTextBlock Text="폴더 모니터링 (.txt 자동 전송)" 
+                                               Variant="SubHeader"/>
+
+                    <Grid Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <components:ModernTextBox Grid.Column="0" 
+                                                 Text="{Binding MonitorFolder}"
+                                                 IsReadOnly="True"
+                                                 Placeholder="모니터링할 폴더를 선택하세요"/>
+
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="12,0,0,0">
+                            <components:ModernCheckBox Content="하위 폴더 포함"
+                                                      IsChecked="{Binding IncludeSubdirectories}"
+                                                      Margin="0,0,12,0"/>
+
+                            <components:ModernButton Content="폴더 선택"
+                                                    Command="{Binding SelectFolderCommand}"
+                                                    Variant="Secondary"
+                                                    Width="100"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                        <components:ModernButton Content="모니터링 시작"
+                                                Command="{Binding StartMonitoringCommand}"
+                                                Variant="Primary"
+                                                Width="150"
+                                                Margin="0,0,8,0"/>
+
+                        <components:ModernButton Content="모니터링 중지"
+                                                Command="{Binding StopMonitoringCommand}"
+                                                Variant="Secondary"
+                                                Width="150"/>
+                    </StackPanel>
+                </StackPanel>
+
+                <!-- 백업 설정 -->
+                <StackPanel Grid.Row="3" Margin="0,16,0,0">
+                    <components:ModernTextBlock Text="백업 설정 (전송 후 파일 이동 및 삭제)" 
+                                               Variant="SubHeader"/>
+
+                    <Grid Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <components:ModernTextBox Grid.Column="0" 
+                                                 Text="{Binding BackupFolder}"
+                                                 IsReadOnly="True"
+                                                 Placeholder="백업 폴더를 선택하세요"/>
+
+                        <components:ModernButton Grid.Column="1" 
+                                                Content="백업 폴더 선택"
+                                                Command="{Binding SelectBackupFolderCommand}"
+                                                Variant="Secondary"
+                                                Width="130" 
+                                                Margin="12,0,0,0"/>
+                    </Grid>
+
+                    <components:ModernCheckBox Margin="0,12,0,0"
+                                              IsChecked="{Binding EnableBackupAndDelete}"
+                                              Content="전송 성공 시 파일을 백업 폴더로 이동하고 원본 삭제"/>
+                </StackPanel>
+
+                <!-- 연결된 클라이언트 -->
+                <Grid Grid.Row="4" Margin="0,16,0,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0">
+                        <components:ModernTextBlock Text="연결된 클라이언트" 
+                                                   Variant="SubHeader"/>
+
+                        <components:ModernTextBlock HorizontalAlignment="Right"
+                                                   VerticalAlignment="Center"
+                                                   Variant="Caption"
+                                                   IsSecondary="True">
+                            <Run Text="{Binding Clients.Count, Mode=OneWay}"/>
+                            <Run Text="개 연결됨"/>
+                        </components:ModernTextBlock>
+                    </Grid>
+
+                    <ListBox Grid.Row="1"
+                             ItemsSource="{Binding Clients}"
+                             Style="{StaticResource ModernListBox}"
+                             Margin="0,8,0,0">
+                        <ListBox.ItemContainerStyle>
+                            <Style TargetType="ListBoxItem" BasedOn="{StaticResource ModernListBoxItem}"/>
+                        </ListBox.ItemContainerStyle>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
+
+                                    <Grid Grid.Row="0">
+                                        <components:ModernTextBlock Text="{Binding ClientId}" 
+                                                                   Variant="Body"
+                                                                   IsBold="True"/>
+
+                                        <components:ModernTextBlock Text="{Binding Status}"
+                                                                   HorizontalAlignment="Right"
+                                                                   Variant="Caption"
+                                                                   IsSecondary="True"/>
+                                    </Grid>
+
+                                    <components:ModernTextBlock Grid.Row="1"
+                                                               Text="{Binding IpAddress}"
+                                                               Variant="Caption"
+                                                               IsSecondary="True"
+                                                               Margin="0,4,0,0"/>
+
+                                    <ProgressBar Grid.Row="2"
+                                                 Value="{Binding Progress}"
+                                                 Height="4"
+                                                 Margin="0,8,0,0"
+                                                 Foreground="{StaticResource PrimaryBrush}"/>
+                                </Grid>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- Right Panel - Logs -->
+        <Border Grid.Column="2" Style="{StaticResource CardBorder}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0">
+                    <components:ModernTextBlock Text="로그" Variant="SubHeader"/>
+
+                    <components:ModernButton Content="지우기"
+                                            Command="{Binding ClearLogsCommand}"
+                                            Variant="Secondary"
+                                            HorizontalAlignment="Right"
+                                            Padding="12,6"/>
+                </Grid>
+
+                <ListBox Grid.Row="1" 
+                         ItemsSource="{Binding Logs}"
+                         Style="{StaticResource ModernListBox}"
+                         Margin="0,12,0,0">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="ListBoxItem">
+                                        <ContentPresenter Margin="0,4"/>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding}"
+                                       TextWrapping="Wrap"
+                                       FontSize="12"
+                                       FontFamily="Consolas"
+                                       Foreground="{StaticResource TextSecondaryBrush}"/>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

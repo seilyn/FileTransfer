@@ -1,0 +1,81 @@
+﻿<Window x:Class="OutboundFileTransferTool.ModeSelectionView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:cc="clr-namespace:OutboundFileTransferTool.Components"
+        Title="모드 선택"
+        Height="420" Width="450"
+        WindowStartupLocation="CenterScreen"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        WindowStyle="None"
+        AllowsTransparency="True">
+
+    <Border CornerRadius="16"
+            Background="{StaticResource SurfaceBrush}"
+            BorderBrush="{StaticResource BorderBrush}"
+            BorderThickness="1"
+            Padding="40">
+        <Border.Effect>
+            <DropShadowEffect Color="#000000" Opacity="0.15" BlurRadius="30" ShadowDepth="0"/>
+        </Border.Effect>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- 타이틀 -->
+            <StackPanel Grid.Row="0" HorizontalAlignment="Center">
+                <cc:ModernTextBlock Text="파일 전송 시스템"
+                                           Variant="Header"
+                                           HorizontalAlignment="Center"/>
+
+                <cc:ModernTextBlock Text="실행 모드를 선택해주세요"
+                                           Variant="Body"
+                                           IsSecondary="True"
+                                           HorizontalAlignment="Center"
+                                           Margin="0,8,0,0"/>
+            </StackPanel>
+
+            <Separator Grid.Row="1" Margin="0,24,0,24"/>
+
+            <!-- 모드 선택 버튼들 -->
+            <StackPanel Grid.Row="2" VerticalAlignment="Center">
+                <cc:ModernButton x:Name="btnServerMode"
+                                        Content="서버 모드"
+                                        Variant="Primary"
+                                        Height="80"
+                                        FontSize="20"
+                                        Click="BtnServerMode_Click">
+                    <cc:ModernButton.ToolTip>
+                        <ToolTip Content="클라이언트 연결을 받고 파일을 전송합니다"/>
+                    </cc:ModernButton.ToolTip>
+                </cc:ModernButton>
+
+                <cc:ModernButton x:Name="btnClientMode"
+                                        Content="클라이언트 모드"
+                                        Variant="Secondary"
+                                        Height="80"
+                                        FontSize="20"
+                                        Margin="0,16,0,0"
+                                        Click="BtnClientMode_Click">
+                    <cc:ModernButton.ToolTip>
+                        <ToolTip Content="서버에 연결하고 파일을 수신합니다"/>
+                    </cc:ModernButton.ToolTip>
+                </cc:ModernButton>
+            </StackPanel>
+
+            <!-- 닫기 버튼 -->
+            <cc:ModernButton Grid.Row="3"
+                                    Content="취소"
+                                    Variant="Secondary"
+                                    Width="120"
+                                    HorizontalAlignment="Right"
+                                    Margin="0,24,0,0"
+                                    Click="BtnCancel_Click"/>
+        </Grid>
+    </Border>
+</Window>

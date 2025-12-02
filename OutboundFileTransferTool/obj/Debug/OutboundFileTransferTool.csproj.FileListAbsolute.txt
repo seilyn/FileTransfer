@@ -1,0 +1,70 @@
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\OutboundFileTransferTool.exe.config
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\OutboundFileTransferTool.exe
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\OutboundFileTransferTool.pdb
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.AssemblyReference.cache
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.SuggestedBindingRedirects.cache
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ClientView.baml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ServerView.baml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\App.baml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MainWindow.g.cs
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ClientView.g.cs
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ServerView.g.cs
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\App.g.cs
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool_MarkupCompile.cache
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool_MarkupCompile.lref
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MainWindow.baml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Styles\CommonStyles.baml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.g.resources
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.Properties.Resources.resources
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.GenerateResource.cache
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.CoreCompileInputs.cache
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.exe
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.pdb
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ModeSelectionView.baml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ModeSelectionView.g.cs
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\Hardcodet.NotifyIcon.Wpf.dll
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\Hardcodet.NotifyIcon.Wpf.xml
+D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.CopyComplete
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\Images\program-icon.ico
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\OutboundFileTransferTool.exe.config
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\OutboundFileTransferTool.exe
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\OutboundFileTransferTool.pdb
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\Hardcodet.NotifyIcon.Wpf.dll
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\bin\Debug\Hardcodet.NotifyIcon.Wpf.xml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.AssemblyReference.cache
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.SuggestedBindingRedirects.cache
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ClientView.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ModeSelectionView.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ServerView.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\App.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MainWindow.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ClientView.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ModeSelectionView.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\ServerView.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\App.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool_Content.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool_MarkupCompile.cache
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool_MarkupCompile.lref
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MainWindow.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Styles\CommonStyles.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.g.resources
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.Properties.Resources.resources
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.GenerateResource.cache
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.CoreCompileInputs.cache
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.csproj.CopyComplete
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.exe
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\OutboundFileTransferTool.pdb
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MergedResources\Colors.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MergedResources\Generics.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\MessageBoxView.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Views\MessageBoxView.g.cs
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\ModernButton.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\ModernCheckBox.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\ModernListBox.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\ModernProgressBar.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\ModernTextBlock.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\ModernTextBox.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\Components\Styles\NumericTextBox.baml
+D:\TFS\Misc\OutboundFileTransferTool\OutboundFileTransferTool\obj\Debug\MergedResources\Converters.baml

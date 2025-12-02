@@ -1,0 +1,118 @@
+[10:41:05.784][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Image\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[10:41:43.266][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[10:45:49.835][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[10:53:02.503][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[10:56:00.335][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[10:58:53.803][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:01:44.412][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 33
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 28
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:02:24.654][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 42
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 29
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:02:45.115][E]System.IO.DirectoryNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 경로의 일부를 찾을 수 없습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 42
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 29
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:03:45.346][E]System.ArgumentException: 'picture' 인수는 Icon(으)로 사용할 수 있는 그림이어야 합니다.
+   위치: System.Drawing.Icon.Initialize(Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 42
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 29
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:10:13.547][E]System.IO.FileNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 파일을 찾을 수 없습니다.
+파일 이름: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico'
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 42
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 29
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:10:36.274][E]System.IO.FileNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 파일을 찾을 수 없습니다.
+파일 이름: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico'
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 42
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 29
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48
+[11:10:56.711][E]System.IO.FileNotFoundException: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico' 파일을 찾을 수 없습니다.
+파일 이름: 'D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\bin\Release\Images\program-icon.ico'
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   위치: System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   위치: System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   위치: System.Drawing.Icon..ctor(String fileName)
+   위치: OutboundFileTransferTool.MainWindow.InitializeTrayIcon() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 42
+   위치: OutboundFileTransferTool.MainWindow..ctor() 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\MainWindow.xaml.cs:줄 29
+   위치: OutboundFileTransferTool.App.OnStartup(StartupEventArgs e) 파일 D:\31. FileTransfer\OutboundFileTransferTool\OutboundFileTransferTool\App.xaml.cs:줄 48

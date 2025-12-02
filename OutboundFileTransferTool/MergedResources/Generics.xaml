@@ -1,0 +1,19 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Colors를 먼저 로드 -->
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/MergedResources/Colors.xaml"/>
+
+        <!-- 컴포넌트 스타일들 -->
+        <ResourceDictionary Source="/Components/Styles/ModernButton.xaml"/>
+        <ResourceDictionary Source="/Components/Styles/ModernTextBox.xaml"/>
+        <ResourceDictionary Source="/Components/Styles/ModernTextBlock.xaml"/>
+        <ResourceDictionary Source="/Components/Styles/ModernCheckBox.xaml"/>
+        <ResourceDictionary Source="/Components/Styles/ModernListBox.xaml"/>
+        <ResourceDictionary Source="/Components/Styles/ModernProgressBar.xaml"/>
+
+        <ResourceDictionary Source="/Components/Styles/NumericTextBox.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+
+</ResourceDictionary>

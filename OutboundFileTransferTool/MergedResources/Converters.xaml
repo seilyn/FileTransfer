@@ -1,0 +1,10 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:local="clr-namespace:OutboundFileTransferTool.Utils">
+
+    <local:InverseBoolConverter x:Key="InverseBoolConverter"/>
+    <BooleanToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+    <local:AndConverter x:Key="AndConverter"/>
+    <local:BoolToModeConverter x:Key="BoolToModeConverter"/>
+
+</ResourceDictionary>

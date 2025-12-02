@@ -1,0 +1,104 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:local="clr-namespace:OutboundFileTransferTool.Components">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/MergedResources/Colors.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+    <!-- ModernProgressBar 기본 스타일 -->
+    <Style TargetType="{x:Type local:ModernProgressBar}">
+        <Setter Property="Height" Value="8"/>
+        <Setter Property="Background" Value="#E2E8F0"/>
+        <Setter Property="Foreground" Value="{StaticResource PrimaryBrush}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type local:ModernProgressBar}">
+                    <Grid x:Name="TemplateRoot" SnapsToDevicePixels="True">
+                        <!-- Background Track -->
+                        <Border x:Name="PART_Track"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="4"/>
+
+                        <!-- Progress Indicator -->
+                        <Border x:Name="PART_Indicator"
+                                HorizontalAlignment="Left"
+                                Background="{TemplateBinding Foreground}"
+                                CornerRadius="4">
+                            <Border.Effect>
+                                <DropShadowEffect Color="{Binding Foreground.Color, RelativeSource={RelativeSource TemplatedParent}}" 
+                                                  Opacity="0.3" 
+                                                  BlurRadius="8" 
+                                                  ShadowDepth="0"/>
+                            </Border.Effect>
+                        </Border>
+                    </Grid>
+
+                    <ControlTemplate.Triggers>
+                        <!-- Animated 타입 -->
+                        <Trigger Property="ProgressBarType" Value="Animated">
+                            <Setter Property="Height" Value="10"/>
+                            <Setter TargetName="PART_Track" Property="CornerRadius" Value="5"/>
+                            <Setter TargetName="PART_Indicator" Property="CornerRadius" Value="5"/>
+                            <Setter TargetName="PART_Indicator" Property="Background">
+                                <Setter.Value>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                        <GradientStop Color="#3B82F6" Offset="0"/>
+                                        <GradientStop Color="#2563EB" Offset="0.5"/>
+                                        <GradientStop Color="#1D4ED8" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Setter.Value>
+                            </Setter>
+                            <Setter TargetName="PART_Indicator" Property="Effect">
+                                <Setter.Value>
+                                    <DropShadowEffect Color="#2563EB" 
+                                                      Opacity="0.4" 
+                                                      BlurRadius="12" 
+                                                      ShadowDepth="0"/>
+                                </Setter.Value>
+                            </Setter>
+                        </Trigger>
+
+                        <!-- Success 타입 -->
+                        <Trigger Property="ProgressBarType" Value="Success">
+                            <Setter Property="Foreground" Value="{StaticResource SuccessBrush}"/>
+                            <Setter TargetName="PART_Indicator" Property="Effect">
+                                <Setter.Value>
+                                    <DropShadowEffect Color="#10B981" 
+                                                      Opacity="0.3" 
+                                                      BlurRadius="8" 
+                                                      ShadowDepth="0"/>
+                                </Setter.Value>
+                            </Setter>
+                        </Trigger>
+
+                        <!-- Indeterminate 모드 (로딩 애니메이션) -->
+                        <Trigger Property="IsIndeterminate" Value="True">
+                            <Setter TargetName="PART_Indicator" Property="Width" Value="100"/>
+                            <Trigger.EnterActions>
+                                <BeginStoryboard>
+                                    <Storyboard RepeatBehavior="Forever">
+                                        <DoubleAnimation Storyboard.TargetName="PART_Indicator"
+                                                       Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.X)"
+                                                       From="-100"
+                                                       To="{Binding ActualWidth, RelativeSource={RelativeSource TemplatedParent}}"
+                                                       Duration="0:0:1.5"/>
+                                    </Storyboard>
+                                </BeginStoryboard>
+                            </Trigger.EnterActions>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <Style.Triggers>
+            <Trigger Property="IsIndeterminate" Value="True">
+                <Setter Property="RenderTransform">
+                    <Setter.Value>
+                        <TranslateTransform/>
+                    </Setter.Value>
+                </Setter>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+</ResourceDictionary>
